@@ -1,0 +1,16 @@
+{
+  "name": "biblioteca-emprestimos",
+  "version": "2.0.0",
+  "private": true,
+  "description": "API REST em Express (monolito) com armazenamento em arquivo JSON e interface web para empréstimos de biblioteca",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
